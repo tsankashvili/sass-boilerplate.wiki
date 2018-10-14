@@ -1,0 +1,1 @@
+The base layer is for the styling of common elements without the use of classnames, these are very generic and far reaching styles affecting all instances of any given element.
