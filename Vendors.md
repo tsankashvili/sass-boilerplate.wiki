@@ -1,0 +1,1 @@
+And last you will probably have a vendors/ folder containing all the CSS files from external libraries and frameworks
