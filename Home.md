@@ -92,5 +92,6 @@ The boilerplate contains the entire directory structure needed for a frontend pr
     ├── vendors
     │   └── breakpoint-sass
     │       └── _breakpoint.scss
+    └── app.scss
 
 - - - -
