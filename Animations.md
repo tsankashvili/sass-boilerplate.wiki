@@ -1,0 +1,1 @@
+Any CSS animations used in the project.
