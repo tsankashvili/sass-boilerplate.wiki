@@ -1,0 +1,1 @@
+Many useful functions for manipulating colors and other values.The functions layer contains a number of useful mathematical functions.
