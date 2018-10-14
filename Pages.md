@@ -1,0 +1,1 @@
+If you have page-specific styles, I think it’s cool to put them in a pages/ folder and in a file named after the page.
