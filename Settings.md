@@ -37,7 +37,7 @@ All base options are boolean type - true or false
 
 `$use-helper-margin-styles: false;`
 
-// Include float Styles
+> Include float Styles
 
 `$use-helper-float-styles: false;`
 
